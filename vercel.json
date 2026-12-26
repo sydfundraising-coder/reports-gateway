@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    { "source": "/jholi", "destination": "/jholi/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/jholi/", "destination": "https://sponsorship-ten.vercel.app/" },
+    { "source": "/jholi/:path*", "destination": "https://sponsorship-ten.vercel.app/:path*" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+    ] }
+  ]
+}
