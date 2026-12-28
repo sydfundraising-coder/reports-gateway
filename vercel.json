@@ -1,8 +1,11 @@
 {
   "redirects": [
-    { "source": "/jholi", "destination": "/jholi/", "permanent": false }
+    { "source": "/jholi", "destination": "/jholi/", "permanent": false },
+    { "source": "/nz/jholi", "destination": "/nz/jholi/", "permanent": false }
   ],
   "rewrites": [
+    { "source": "/nz/jholi/", "destination": "https://sponsorship-nz.vercel.app/" },
+    { "source": "/nz/jholi/:path*", "destination": "https://sponsorship-nz.vercel.app/:path*" },
     { "source": "/jholi/", "destination": "https://sponsorship-ten.vercel.app/" },
     { "source": "/jholi/:path*", "destination": "https://sponsorship-ten.vercel.app/:path*" }
   ],
